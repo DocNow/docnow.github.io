@@ -181,3 +181,10 @@ a:hover {
   a img:hover {
     opacity: 50%;
   }
+
+.navbar.home-scrolled { background-color: black; }
+section[id] { scroll-margin-top: 70px; }
+
+.white-paper-feature{margin:24px 0 8px;padding:20px;border-left:4px solid #111;background:rgba(255,255,255,.63)}
+.white-paper-feature h3{margin-top:0;font-weight:600}
+.white-paper-feature .btn{display:inline-block;max-width:100%;white-space:normal;text-align:left}
