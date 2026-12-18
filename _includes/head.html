@@ -1,18 +1,20 @@
   <head>
     <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'none'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="no-referrer">
     <!--
 
-     _____          ___           ___           ___           ___           ___              
-    /  /::\        /  /\         /  /\         /__/\         /  /\         /__/\             
-   /  /:/\:\      /  /::\       /  /:/         \  \:\       /  /::\       _\_ \:\            
-  /  /:/  \:\    /  /:/\:\     /  /:/           \  \:\     /  /:/\:\     /__/\ \:\           
- /__/:/ \__\:|  /  /:/  \:\   /  /:/  ___   _____\__\:\   /  /:/  \:\   _\_ \:\ \:\          
- \  \:\ /  /:/ /__/:/ \__\:\ /__/:/  /  /\ /__/::::::::\ /__/:/ \__\:\ /__/\ \:\ \:\         
-  \  \:\  /:/  \  \:\ /  /:/ \  \:\ /  /:/ \  \:\~~\~~\/ \  \:\ /  /:/ \  \:\ \:\/:/         
-   \  \:\/:/    \  \:\  /:/   \  \:\  /:/   \  \:\  ~~~   \  \:\  /:/   \  \:\ \::/          
-    \  \::/      \  \:\/:/     \  \:\/:/     \  \:\        \  \:\/:/     \  \:\/:/           
-     \__\/        \  \::/       \  \::/       \  \:\        \  \::/       \  \::/            
-                   \__\/         \__\/         \__\/         \__\/         \__\/ 
+     _____          ___           ___           ___           ___           ___
+    /  /::\        /  /\         /  /\         /__/\         /  /\         /__/\
+   /  /:/\:\      /  /::\       /  /:/         \  \:\       /  /::\       _\_ \:\
+  /  /:/  \:\    /  /:/\:\     /  /:/           \  \:\     /  /:/\:\     /__/\ \:\
+ /__/:/ \__\:|  /  /:/  \:\   /  /:/  ___   _____\__\:\   /  /:/  \:\   _\_ \:\ \:\
+ \  \:\ /  /:/ /__/:/ \__\:\ /__/:/  /  /\ /__/::::::::\ /__/:/ \__\:\ /__/\ \:\ \:\
+  \  \:\  /:/  \  \:\ /  /:/ \  \:\ /  /:/ \  \:\~~\~~\/ \  \:\ /  /:/ \  \:\ \:\/:/
+   \  \:\/:/    \  \:\  /:/   \  \:\  /:/   \  \:\  ~~~   \  \:\  /:/   \  \:\ \::/
+    \  \::/      \  \:\/:/     \  \:\/:/     \  \:\        \  \:\/:/     \  \:\/:/
+     \__\/        \  \::/       \  \::/       \  \:\        \  \::/       \  \::/
+                   \__\/         \__\/         \__\/         \__\/         \__\/
 
     -->
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -23,22 +25,14 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="DocNow"/>
     <meta property="og:description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
-    <meta property="og:image" content="{% if page.image %}{{ page.image }}{% else %}http://www.docnow.io/img/docnow.png{% endif %}">
+    <meta property="og:image" content="{% if page.image %}{{ page.image }}{% else %}https://www.docnow.io/img/docnow.png{% endif %}">
     <meta name="keywords" content="archiving,content,socialmedia,streams">
     <meta name="description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
 
     <link href="{{ site.baseurl }}/img/favicon.png" type="image/png" rel="shortcut icon">
     <link href="{{ site.baseurl }}/css/bootstrap.min.css" rel="stylesheet">
     <link href="{{ site.baseurl }}/css/style.css" rel="stylesheet">
-    <link href="https://news.docnow.io/feed" rel="alternate" type="application/rss+xml">
     {% for css_name in page.extra_css %}<link href="{{ site.baseurl }}/css/{{ css_name }}" rel="stylesheet">{% endfor %}
-    {% if page.moved %}<meta http-equiv="refresh" content="3; URL='{{ page.moved }}'" />{% endif %}
 
-    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
-    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-    <!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
-      <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
-    <![endif]-->
+
   </head>
-

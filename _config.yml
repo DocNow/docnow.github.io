@@ -11,8 +11,14 @@ markdown: kramdown
 include:
   - .well-known
 
-ignore:
+exclude:
   - Makefile
+  - Gemfile
+  - Gemfile.lock
+  - "Gemfile 2.lock"
+  - "Gemfile 3.lock"
+  - "Gemfile 4.lock"
+  - README.md
 
 keep_files:
   - .dat

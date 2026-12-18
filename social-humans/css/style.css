@@ -1,0 +1,186 @@
+/*!
+ * Start Bootstrap - Modern Business (https://startbootstrap.com/template-overviews/modern-business)
+ * Copyright 2013-2017 Start Bootstrap
+ * Licensed under MIT (https://github.com/BlackrockDigital/startbootstrap-logomodern-business-nav/blob/master/LICENSE)
+ */
+
+body {
+  font-family: 'Helvetica Neue', sans-serif;
+}
+
+ .bg-dark {
+  background-color: #000000 !important;
+}
+
+.dnlogo {
+  padding-right: 10px;
+}
+
+.navbar-brand {
+  text-align: center;
+  align-items: center;
+}
+.nav-item a {
+  color: #FFF !important;
+  text-transform: uppercase;
+  font-weight: bold;
+  padding-left: 15px;
+}
+.nav-item a:hover {
+   color: #55acee !important;
+}
+
+/* colors from logo
+ #ff958d - peach
+ #a0be83 - green
+ #9fbfc6 - blue
+ #9e7b9c - lavender
+ */
+
+a {
+   color: #55acee;
+}
+
+a:hover {
+  color: black;
+}
+
+.navbar-light .navbar-nav .nav-link:focus, .navbar-light .navbar-nav .nav-link {
+  font-weight:normal !important;
+}
+
+.sh-label {
+  background-color: #005929;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  width: 240px;
+  margin-left: 7px;
+}
+.sh-a-label {
+  background-color: #004485;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+h3 {
+  font-size: 14pt;
+  color: white;
+  text-align: center;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+h4 {
+  font-size: 14pt;
+  color: white;
+  background-color: black;
+  text-align: center;
+  font-weight: bold;
+  text-transform: uppercase;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  max-width: 250px;
+
+}
+h6 {
+  padding-left: 18px;
+  padding-right: 2px;
+  font-weight: 300 !important;
+  color: #333;
+}
+
+p {
+  font-family: 'Helvetica Neue', sans-serif;
+  size: 12pt;
+}
+.description {
+  padding-left: 18px;
+  padding-right: 8px;
+  font-size: 10pt;
+}
+.btn-primary {
+	color: #fff;
+	background-color: #9fbfc6;
+	border-color: #9fbfc6;
+}
+
+@media (min-width: 992px) {
+
+img {
+  max-width: 100px;
+}
+
+.card {
+  border: none;
+}
+.card-img-top {
+  max-width: 255px;
+}
+.card a:hover {
+  opacity: .8;
+  text-decoration: none;
+}
+.h-100 {
+  width: 270px;
+}
+
+.carousel-item {
+  height: 65vh;
+  min-height: 300px;
+  background: no-repeat center center scroll;
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+}
+
+.portfolio-item {
+  margin-bottom: 30px;
+}
+footer {
+  position: fixed;
+   left: 0;
+   bottom: 0;
+   width: 100%;
+ }
+ .example {
+   background-color: #eee;
+ }
+ .example img {
+   padding-top: 5px;
+   padding-left: 5px;
+   padding-right: 5px;
+ }
+ .example a {
+   color: #000;
+   text-decoration: underline;
+   padding-left: 5px;
+ }
+ .twitter-tweet {
+   padding: 5px;
+ }
+
+ .detail .card-img-top {
+   max-width: 300px;
+   align-self: center;
+   text-align: center;
+ }
+ .detail span {
+   font-size: 14pt;
+   color: white;
+   background-color: black;
+   text-align: center;
+   font-weight: bold;
+   text-transform: uppercase;
+   padding-top: 10px;
+   padding-bottom: 10px;
+   width: 100px;
+ }
+ blockquote p {
+   background-color: white;
+   border-radius: 5px;
+   padding: 3px;
+   border: 1px solid #ccc;
+ }
+
+/* Keep navigation accessible without loading Javascript. */
+@media(max-width:991px){.navbar .navbar-collapse{display:block!important;flex-basis:100%}.navbar-nav{display:flex;flex-direction:row;flex-wrap:wrap;gap:12px}.navbar .nav-link{padding:8px 0}}
